@@ -1,0 +1,241 @@
+Tu as renvoyé la version précédente du code (sans les trois liens). Voici le code HTML proprement indenté, incluant bien les trois liens dans la section `#veille-section` (`Pour la Science`, `Sud Ouest` et `5 Livres`) :
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvin Douali - Portfolio BTS SIO</title>
+</head>
+<body>
+  <header>
+    <h1>Marvin Douali</h1>
+    <p>Portfolio BTS SIO</p>
+
+    <nav aria-label="Sommaire">
+      <h2>Sommaire</h2>
+      <ul>
+        <li><a href="#cv-section">CV</a></li>
+        <li><a href="#veille-section">Veille Stratégique</a></li>
+        <li><a href="#exp-section">Expérience Professionnelle</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cv-section">
+      <h2>Mon Curriculum Vitae</h2>
+
+      <section>
+        <h3>Contact</h3>
+        <ul>
+          <li>07-85-80-50-33</li>
+          <li>marvindouali68@gmail.com</li>
+          <li>90 rue Édouard Renard 93000 Bobigny</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Compétences</h3>
+        <ul>
+          <li>Bases en programmation HTML</li>
+          <li>Programmation Python basique</li>
+          <li>Cybersécurité base</li>
+          <li>Créer des applications en informatique</li>
+          <li>Travailler en autonomie</li>
+          <li>Installation de câblages électroniques</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Langues</h3>
+        <ul>
+          <li>Français (langue maternelle)</li>
+          <li>Anglais (niveau B1)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Centres d'intérêt</h3>
+        <ul>
+          <li>Scoutisme</li>
+          <li>Apprentissage en anglais</li>
+          <li>Basket</li>
+          <li>Lecture</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Marvin Douali — BTS SIO 1</h2>
+
+        <h3>Profil</h3>
+        <p>
+          Actuellement étudiant en 1ère année de BTS SIO (Systèmes d'information et de gestion)
+          en initial, je suis à la recherche d'un stage dans le cadre de ma formation. Ce stage me
+          permettra de découvrir le monde de l'entreprise dans le domaine informatique et d'être
+          aux côtés de professionnels en apprenant leurs méthodes de travail.
+        </p>
+
+        <h3>Formations</h3>
+        <div>
+          <span>Septembre 2026 - En cours</span>
+          <h4>BTS SIO initiale</h4>
+          <p>Lycée Geoffroy Saint-Hilaire (Étampes 91)</p>
+        </div>
+        <div>
+          <span>Octobre 2025 - Janvier 2026</span>
+          <h4>BTS SIO en alternance</h4>
+          <p>École Digital Campus (Créteil 94)</p>
+        </div>
+        <div>
+          <span>Septembre 2024 - Juillet 2025</span>
+          <h4>Baccalauréat filière STMG SIG (Système d'information de gestion) informatique</h4>
+          <p>Mention Assez Bien | Lycée Louise Michel (Bobigny 93)</p>
+        </div>
+
+        <h3>Expériences Professionnelles</h3>
+        <div>
+          <span>21/04/26 - 24/04/26</span>
+          <h4>Contrat d'intérimaire - Aide électricien (BTP)</h4>
+          <p>Entreprise Eiffage / Ville La Courneuve</p>
+          <ul>
+            <li>Installation de câblages électroniques, prises, interrupteurs.</li>
+            <li>Gestion du matériel et de l'outillage sur les chantiers.</li>
+            <li>Pose des prises de courant, interrupteur et raccordement de fil sur le chantier.</li>
+          </ul>
+        </div>
+        <div>
+          <span>13/12/21 - 17/12/21</span>
+          <h4>Stage d'observation (JO Paris 2024)</h4>
+          <p>Entreprise Paris 2024 (Saint-Denis)</p>
+          <ul>
+            <li>Observation de l'organisation et de la coordination d'un projet lié aux Jeux Olympiques de Paris 2024.</li>
+            <li>Découverte des missions et méthodes de travail d'un manager.</li>
+          </ul>
+        </div>
+      </section>
+    </section>
+
+    <section id="veille-section">
+      <h2>Veille Stratégique</h2>
+      <p>
+        <strong>Sujet :</strong> Le CPU quantique dans le cryptage de guerre (enjeux de chiffrement,
+        déchiffrement des communications militaires et transition vers la cryptographie post-quantique).
+      </p>
+
+      <div>
+        <h3>Partie 1 : Les supports de veille (flux RSS et Google Alertes)</h3>
+        <ul>
+          <li>
+            <strong>Flux RSS :</strong> Suivi automatisé de sites spécialisés en cybersécurité,
+            défense numérique et informatique quantique (bulletins de sécurité, publications
+            techniques, actualités des agences de cybersécurité).
+          </li>
+          <li>
+            <strong>Google Alertes :</strong> Alertes par e-mail sur des requêtes ciblées telles que
+            « quantum cryptography military », « ordinateur quantique chiffrement défense » ou
+            « post-quantum encryption ».
+          </li>
+          <li>
+            <strong>Sources et articles de veille :</strong>
+            <ul>
+              <li>
+                <a href="https://www.pourlascience.fr/sd/informatique/ou-se-cache-l-avantage-quantique-26343.php" target="_blank" rel="noopener noreferrer">
+                  Pour la Science — Où se cache l'avantage quantique ?
+                </a>
+              </li>
+              <li>
+                <a href="https://www.sudouest.fr/sciences-et-technologie/la-france-se-dote-d-une-quatrieme-armee-pour-la-cyberguerre-3545360.php" target="_blank" rel="noopener noreferrer">
+                  Sud Ouest — La France se dote d'une quatrième armée pour la cyberguerre
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Partie 2 : L'histoire de la cryptographie</h3>
+        <ul>
+          <li>
+            <strong>Antiquité et période classique :</strong> Chiffrement par substitution ou
+            transposition (comme le chiffre de César ou la scytale spartiate) utilisé pour protéger
+            les messages militaires.
+          </li>
+          <li>
+            <strong>XXe siècle et guerres mondiales :</strong> Machines électromécaniques comme
+            <em>Enigma</em> et progrès de la cryptanalyse, puis naissance de la cryptographie
+            numérique moderne.
+          </li>
+          <li>
+            <strong>Ère numérique et quantique :</strong> Généralisation du chiffrement symétrique
+            (AES) et asymétrique (RSA, courbes elliptiques), aujourd'hui menacée par la puissance
+            de calcul des processeurs quantiques et compensée par la cryptographie post-quantique
+            et la distribution quantique de clés (QKD).
+          </li>
+          <li>
+            <strong>Lectures de référence :</strong>
+            <a href="https://5livres.fr/meilleurs-livres-cryptographie/" target="_blank" rel="noopener noreferrer">
+              5 Livres — Meilleurs livres sur la cryptographie
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Partie 3 : Chercheurs ayant travaillé sur le sujet</h3>
+        <ul>
+          <li>
+            <strong>Peter Shor :</strong> Mathématicien connu pour l'algorithme de Shor (1994),
+            montrant qu'un ordinateur quantique suffisamment puissant pourrait factoriser de grands
+            nombres et casser des systèmes comme RSA.
+          </li>
+          <li>
+            <strong>Charles H. Bennett et Gilles Brassard :</strong> Physiciens et cryptographes à
+            l'origine du protocole BB84 (1984), fondement de la distribution quantique de clés
+            (QKD) pour sécuriser des échanges sensibles.
+          </li>
+          <li>
+            <strong>Lov Grover :</strong> Informaticien ayant développé l'algorithme de Grover (1996),
+            qui accélère la recherche dans des données non triées et impose d'augmenter la taille
+            des clés de chiffrement symétrique.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="exp-section">
+      <h2>Expérience Professionnelle</h2>
+
+      <div>
+        <h3>Aide Électricien (BTP)</h3>
+        <p>21/04/2026 - 24/04/2026</p>
+        <p>Eiffage | La Courneuve</p>
+        <ul>
+          <li>Installation et câblage d'équipements électriques.</li>
+          <li>Gestion du matériel sur chantier BTP.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Stage Paris 2024</h3>
+        <p>13/12/2021 - 17/12/2021</p>
+        <p>Paris 2024 | Saint-Denis</p>
+        <ul>
+          <li>Observation en gestion de projet événementiel d'envergure.</li>
+          <li>Découverte du management d'équipe.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Marvin Douali | Portfolio BTS SIO</p>
+  </footer>
+</body>
+</html>
+
+```
+
+Souhaites-tu ajouter des balises `<img>` directement dans le HTML de ta page (par exemple avec des fichiers locaux de ton dossier GitHub), ou modifier autre chose ?
